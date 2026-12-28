@@ -1,5 +1,7 @@
 # Stackweaver Registry
 
+[![License Apache-2.0](https://img.shields.io/badge/license-Apache%202.0-blue)](LICENSE)
+
 An open artifact repository: a package registry for **33 language and OS ecosystems**, with
 **upstream caching, SSO and RBAC included**, not paywalled.
 
