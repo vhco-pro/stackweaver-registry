@@ -15,8 +15,8 @@ For containers, free is solved (Harbor, Quay, Zot). For multi-format hosting, fr
 **breadth, plus caching proxies of upstream registries, plus single sign-on.**
 
 Pulp has the plumbing and no UI. Gitea has the UI and 23 formats and **cannot cache an upstream**.
-Harbor caches beautifully and speaks **only OCI**. JFrog and Sonatype have all of it and fence SSO,
-HA and quotas behind a licence.
+Harbor caches beautifully and speaks **only OCI**. JFrog and Sonatype also offer caching,
+SSO, high availability and quotas.
 
 Breadth is the moat. 33 ecosystems across 33 protocol implementations, reaching 50+ client tools
 and distributions - one Maven-layout handler serves Maven, Gradle, SBT, Ivy and Leiningen; one
@@ -43,7 +43,3 @@ cargo add          mvn dependency:get        ansible-galaxy collection install
 Every format is gated by running the **real client** against the server in a container and
 asserting the result. The documentation of these protocols is routinely wrong; the client is the
 specification. See `docs/internal/plans/foundation/conformance-harness.md`.
-
-## Licence
-
-Apache 2.0. Every feature, including SSO and RBAC. See [LICENSE](./LICENSE).
